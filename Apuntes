@@ -17,3 +17,10 @@ Crear dos tarjetas que contabilicen el uso de los descuentos, uno desde el punto
 REGLAS DEL NEGOCIO ADOPTADAS:
   - Deduplicación de intenciones por SUBSCRIBER_ID, FECHA y CANAL. Si en un mis día hubieron 5 intenciones asociadas al mismo canal y subs, se tomará solo una.
   - 
+
+
+TABLAS UTILIZADAS:
+INVENTARIO: Información de ofertas suplementarias activas
+INVENATARIO OFERTAS FIJO: Información de ofertas activas 2?
+MOVIMIENTOS: Altas y bajas
+INTENCIONES GLOBAL: tabla de intenciones creada a partir de tablas SANDBOX (Investigar tabla WORKORDER)
