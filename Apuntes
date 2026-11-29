@@ -1,0 +1,19 @@
+Apuntes:
+Crear dos tarjetas que contabilicen el uso de los descuentos, uno desde el punto de vista Económico (que se reflejan en el inventario) y otro desde el punto de vista Comercial (Aplicados en retención)
+  - Donde es más optimo hacer el CASE WHEN? en tableau o en SQL?
+  - Consolidar todos los apuntes
+  - Integrar multiples fuentes de datos en el tablero, de forma que no requiera hacer muchos querys.
+  - Averiguar cuales son los filtros que aplica kuantica a las intenciones
+  - Averiguar cuál es la lógica de la tabla INVENTARIO OFERTAS FIJO
+  - Distinguir el nivel de intenciones mediante (Gestión) que es tomar el total de las intenciones para dar seguimiento al rendimiento de los asesores
+    - nivel Servicio diario: reducir las intenciones a 
+  - Si quiero hacer seguimiento de cuánto usan Descuento como herramienta de retención, debería tomar la utilización de la herramienta por Cliente. y si el cliente fue cinco veces en el día, tomar los cinco valores
+
+ PROBLEMATICAS:
+  - Un cliente puede tener multiples intenciones al día, si solo tomo la última pierdo cuántas trabaja un asesor y cuánto usa las herramientas, además un cliente puede tener multiples servicio
+  - 
+
+
+REGLAS DEL NEGOCIO ADOPTADAS:
+  - Deduplicación de intenciones por SUBSCRIBER_ID, FECHA y CANAL. Si en un mis día hubieron 5 intenciones asociadas al mismo canal y subs, se tomará solo una.
+  - 
