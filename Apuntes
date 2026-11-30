@@ -8,7 +8,7 @@ Crear dos tarjetas que contabilicen el uso de los descuentos, uno desde el punto
   - Distinguir el nivel de intenciones mediante (Gestión) que es tomar el total de las intenciones para dar seguimiento al rendimiento de los asesores
     - nivel Servicio diario: reducir las intenciones a 
   - Si quiero hacer seguimiento de cuánto usan Descuento como herramienta de retención, debería tomar la utilización de la herramienta por Cliente. y si el cliente fue cinco veces en el día, tomar los cinco valores
-
+  - Preguntar cuánto tiempo debe un cliente permanecer con el servicio para justificar la aplicación del descuento.
  PROBLEMATICAS:
   - Un cliente puede tener multiples intenciones al día, si solo tomo la última pierdo cuántas trabaja un asesor y cuánto usa las herramientas, además un cliente puede tener multiples servicio
   - 
